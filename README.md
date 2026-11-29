@@ -65,9 +65,9 @@ Because the project runs strictly on HTML and CSS without client-side scripting,
 
 <div align="center">
   <!-- Replace the src attributes below with your uploaded GitHub screenshot URLs -->
-  <img width="260" alt="Home view - index.html" src="https://via.placeholder.com/600x360?text=Home+View+(index.html)" />
-  <img width="260" alt="Podcast detail view - podcast.html" src="https://via.placeholder.com/600x360?text=Podcast+View+(podcast.html)" />
-  <img width="260" alt="Episode player view - episode.html" src="https://via.placeholder.com/600x360?text=Episode+View+(episode.html)" />
+  <img width="260" alt="Home view - index.html" src="https://res.cloudinary.com/dbadhyp7x/image/upload/v1795959992/portada_cjgtyb.png" />
+  <img width="260" alt="Podcast detail view - podcast.html" src="https://res.cloudinary.com/dbadhyp7x/image/upload/v1795959992/podcast_puyphn.png" />
+  <img width="260" alt="Episode player view - episode.html" src="https://res.cloudinary.com/dbadhyp7x/image/upload/v1795959992/capitulo_fefjdf.png" />
 </div>
 
 ---
